@@ -21,7 +21,7 @@ komiicat@gmail.com | 010-7924-4901 | Seoul, South Korea
 
 ## EXPERIENCE
 #### kakaobank || 2026 – Present
-*Intern, AI Tech & Strategy*
+*Manager, AI Tech & Strategy*
 
 #### PricewaterhouseCoopers || 2026
 *Intern, Cyber AI Lab*
