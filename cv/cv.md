@@ -84,7 +84,7 @@ Junyoung Park, **Seongyong Ju**, Sunghwan Park, Jaewoo Lee
 (*Project for Artificial Intelligence and Security Technology*)
 - Developed a Bidirectional LSTM Autoencoder-based time-series anomaly detection pipeline for identifying cyber attack intervals in HAI industrial control system data
 
-## HONORS & Patents
+## HONORS & PATENTS
 #### 2026 ASCII-THON University Hackathon, Security Solution Track || Jan 2026
 Excellence Award | *Ajou University*
 - Developed an integrated data rights service for digitally excluded groups, streamlining consent analysis and rights enforcement to prevent targeted digital crimes
