@@ -1,4 +1,4 @@
-I am an intern on the AI Tech & Strategy team at [kakaobank](https://www.kakaobank.com/).
+I am working on the AI Tech & Strategy team at [kakaobank](https://www.kakaobank.com/).
 
 My interest lies in AI safety, particularly in optimizing LLMs and agents so that they stay safe without becoming slow or costly to run.
 
