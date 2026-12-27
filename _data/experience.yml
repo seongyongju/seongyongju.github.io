@@ -1,6 +1,6 @@
 # Newest first. `team` and `org_url` are optional; only `org` gets the link.
-- role: Intern
-  team: AI Tech & Strategy
+- role: Manager
+  team: AI Group | AI Tech & Strategy
   org: kakaobank
   org_url: "https://www.kakaobank.com/"
   dates: 2026 - Present
