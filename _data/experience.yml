@@ -1,4 +1,5 @@
-# Newest first. `team`, `team_url` and `org_url` are optional; each URL links its own name.
+# Newest first. `team` and `org_url` are optional; `org_url` links `org`. To link a lab instead,
+# put an <a> tag in `team`.
 - role: Manager
   team: AI Group | AI Tech & Strategy
   org: kakaobank
@@ -12,20 +13,17 @@
   dates: 2026
 
 - role: Research Intern
-  team: Security Optimization Research Lab
-  team_url: "https://sor.snu.ac.kr/"
+  team: '<a href="https://sor.snu.ac.kr/">Security Optimization Research Lab</a>'
   org: Seoul National University
   dates: 2026
 
 - role: Research Intern
-  team: Trustworthy AI Lab
-  team_url: "https://trustworthyai.co.kr/"
+  team: '<a href="https://trustworthyai.co.kr/">Trustworthy AI Lab</a>'
   org: Chung-Ang University
   dates: 2025
 
 - role: Research Intern
-  team: Cyber Physical System Security Lab
-  team_url: "https://cpss.cau.ac.kr/"
+  team: '<a href="https://cpss.cau.ac.kr/">Cyber Physical System Security Lab</a>'
   org: Chung-Ang University
   dates: 2024 - 2025
 
